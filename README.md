@@ -4,5 +4,5 @@ Yet another external automation bot for *Lineage 2*, powered by real-time comput
 
 ## Screenshots 
 
-![Bot Interface](L2BotDll/app-dashboard.webp)
+![Bot Interface](L2BotDll/app-dashboard.webp1)
 ![In-Game Automation](L2BotDll/app-autotarget.webp)
